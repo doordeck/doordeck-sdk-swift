@@ -1,3 +1,13 @@
+> **Deprecated: this SDK is no longer maintained.**
+>
+> It relies on TLS certificate pinning, so it will stop connecting to Doordeck once Doordeck's
+> certificates change. Please migrate:
+>
+> - **Without UI:** the [Doordeck Headless SDK for Swift Package Manager](https://github.com/doordeck/doordeck-headless-sdk-spm)
+>   (version 2.16.0 or later), available now.
+> - **With UI:** a new iOS UI SDK built on the Headless SDK is being published as the
+>   replacement for this one.
+
 # doordeck-sdk-swift
 
 This readme will explain the necessary steps, to import Doordeck into your app.
