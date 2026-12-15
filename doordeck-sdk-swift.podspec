@@ -4,7 +4,7 @@ spec.platform = :ios
 spec.ios.deployment_target = '10.0'
 spec.name = "doordeck-sdk-swift"
 spec.social_media_url = "https://twitter.com/doordeck"
-spec.summary = "Doordeck allows you to unlock your access control doors via your phone, visit Doordeck.com for more details"
+spec.summary = "Deprecated. Doordeck allows you to unlock your access control doors via your phone, visit Doordeck.com for more details"
 spec.requires_arc = true
 
 
