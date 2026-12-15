@@ -5,6 +5,9 @@
 >
 > - **Without UI:** the [Doordeck Headless SDK for Swift Package Manager](https://github.com/doordeck/doordeck-headless-sdk-spm)
 >   (version 2.16.0 or later), available now.
+>   It is not a drop-in replacement: its API is different (for example, `KDoordeckFactory().initialize`
+>   with a mandatory `apiEnvironment`), so follow its
+>   [setup guide](https://github.com/doordeck/doordeck-headless-sdk#getting-started).
 > - **With UI:** a new iOS UI SDK built on the Headless SDK is being published as the
 >   replacement for this one.
 
