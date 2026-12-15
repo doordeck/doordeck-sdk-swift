@@ -8,6 +8,8 @@
 >   It is not a drop-in replacement: its API is different (for example, `KDoordeckFactory().initialize`
 >   with a mandatory `apiEnvironment`), so follow its
 >   [setup guide](https://github.com/doordeck/doordeck-headless-sdk#getting-started).
+>   The CocoaPods `DoordeckSDK` pod is no longer updated and still pins certificates; use Swift
+>   Package Manager ([doordeck-headless-sdk-spm](https://github.com/doordeck/doordeck-headless-sdk-spm)) instead.
 > - **With UI:** a new iOS UI SDK built on the Headless SDK is being published as the
 >   replacement for this one.
 
